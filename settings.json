@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "homiessmps2.mcsh.gg",
+    "ip": "prachand-empire.mcsh.gg",
     "port": 25565,
     "version": "1.20.1",
     "try-creative": false
